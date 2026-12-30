@@ -1,0 +1,1020 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To My Favourite Person</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="ludo.css">
+    <link rel="stylesheet" href="surprise.css">
+    <link rel="stylesheet" href="letter.css">
+<link rel="stylesheet" href="finale.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+</head>
+
+<body>
+
+    <div class="ambient-light light-one"></div>
+    <div class="ambient-light light-two"></div>
+
+    <div id="particles" aria-hidden="true"></div>
+    <div id="butterflies" aria-hidden="true"></div>
+
+    <!-- Opening page -->
+
+    <section id="welcome" class="page active">
+
+        <div class="hero">
+
+            <div class="hero-text">
+
+                <div class="small-heading reveal">
+                    ✧ SOMETHING UNEXPECTED AWAITS ✧
+                </div>
+
+                <h1 class="reveal">
+                    To My<br>
+                    <span>Favourite Person.</span>
+                </h1>
+
+                <div class="gold-line reveal"></div>
+
+                <h2 class="reveal">
+                    Psst... Minion!
+                </h2>
+
+                <p class="reveal">
+                    Wondering what's inside?
+                </p>
+
+                <p class="mystery reveal">
+                    Well, I'm not telling you that easily.
+                </p>
+
+                <button id="enterBtn" class="magic-button reveal">
+                    Only one way to find out
+                    <span>→</span>
+                </button>
+
+            </div>
+
+            <div class="character-area">
+
+                <div class="character-glow"></div>
+
+                <div id="bobCanvas"
+                     role="button"
+                     tabindex="0"
+                     aria-label="Make Bob dance">
+                </div>
+
+                <div id="bobSpeech">
+                    Bello!
+                </div>
+
+                <p class="tap-hint">
+                    ✧ Tap Bob ✧
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Next chapter -->
+
+   
+<!-- CHAPTER ONE: GOODBYE 2026 -->
+
+<section id="chapterOne" class="page">
+
+    <div class="journey-container">
+
+        <div class="chapter-label">
+            ✧ A LITTLE LOOK BACK ✧
+        </div>
+
+        <h1 class="journey-title">
+            Before 2026<br>
+            <span>Becomes a Memory.</span>
+        </h1>
+
+        <p class="journey-intro">
+            Some moments deserve a little more
+            than just a goodbye.
+        </p>
+
+        <div class="memory-path">
+
+            <button class="memory-node"
+                    data-memory="0">
+                <span class="memory-icon">💬</span>
+                <strong>Our Conversations</strong>
+                <small>Tap to discover</small>
+            </button>
+
+            <button class="memory-node"
+                    data-memory="1">
+                <span class="memory-icon">😂</span>
+                <strong>Our Madness</strong>
+                <small>Tap to discover</small>
+            </button>
+
+            <button class="memory-node"
+                    data-memory="2">
+                <span class="memory-icon">🙄</span>
+                <strong>Our Arguments</strong>
+                <small>Tap to discover</small>
+            </button>
+
+            <button class="memory-node"
+                    data-memory="3">
+                <span class="memory-icon">✨</span>
+                <strong>Our Friendship</strong>
+                <small>Tap to discover</small>
+            </button>
+
+        </div>
+
+        <div id="memoryMessage"
+             class="memory-message"
+             aria-live="polite">
+
+            Every little moment has its own story.
+            Pick one above.
+
+        </div>
+
+        <div class="discovery-progress">
+
+            <div class="discovery-track">
+                <div id="memoryProgress"></div>
+            </div>
+
+            <p id="memoryCount">
+                0 of 4 memories discovered
+            </p>
+
+        </div>
+
+        <button id="journeyNext"
+                class="magic-button"
+                disabled>
+            There's more to our story →
+        </button>
+
+        <button id="backBtn" class="quiet-button">
+            ← Go back
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- CHAPTER TWO: APPRECIATION -->
+
+<section id="chapterTwo" class="page">
+
+    <div class="journey-container">
+
+        <div class="chapter-label">
+            ✧ THE LITTLE THINGS ✧
+        </div>
+
+        <h1 class="journey-title">
+            The Beautiful Thing<br>
+            <span>About Us.</span>
+        </h1>
+
+        <p class="journey-intro">
+            There are a few things I probably
+            don't say enough.
+        </p>
+
+        <div class="appreciation-grid">
+
+            <button class="appreciation-card"
+                    data-card="0">
+
+                <span class="appreciation-icon">🌻</span>
+
+                <strong>Being Yourself</strong>
+
+                <p class="card-message">
+                    Thank you for being someone
+                    around whom I can just be myself,
+                    without pretending or overthinking.
+                </p>
+
+                <small>Tap to reveal</small>
+
+            </button>
+
+            <button class="appreciation-card"
+                    data-card="1">
+
+                <span class="appreciation-icon">🦋</span>
+
+                <strong>Understanding Me</strong>
+
+                <p class="card-message">
+                    Thank you for listening to my
+                    endless stories and random thoughts
+                    without making me feel judged.
+                </p>
+
+                <small>Tap to reveal</small>
+
+            </button>
+
+            <button class="appreciation-card"
+                    data-card="2">
+
+                <span class="appreciation-icon">🌷</span>
+
+                <strong>Our Imperfections</strong>
+
+                <p class="card-message">
+                    We disagree, argue and annoy
+                    each other. But I appreciate how
+                    we try to understand each other
+                    afterwards.
+                </p>
+
+                <small>Tap to reveal</small>
+
+            </button>
+
+            <button class="appreciation-card"
+                    data-card="3">
+
+                <span class="appreciation-icon">☀️</span>
+
+                <strong>Ordinary Moments</strong>
+
+                <p class="card-message">
+                    Even the most ordinary conversations
+                    can become wonderful memories.
+                    Thank you for all those little moments.
+                </p>
+
+                <small>Tap to reveal</small>
+
+            </button>
+
+        </div>
+
+        <p id="appreciationCount"
+           class="appreciation-count"
+           aria-live="polite">
+
+            0 of 4 messages revealed
+
+        </p>
+
+        <button id="appreciationNext"
+                class="magic-button"
+                disabled>
+
+            Something else awaits →
+
+        </button>
+
+        <button id="appreciationBack"
+                class="quiet-button">
+
+            ← Previous chapter
+
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- CHAPTER THREE: A NEW CHAPTER -->
+
+<section id="chapterThree" class="page">
+
+    <div class="year-sunlight"></div>
+
+    <div class="year-container">
+
+        <div class="chapter-label year-reveal">
+            ✧ TURNING THE PAGE ✧
+        </div>
+
+        <div class="year-display year-reveal">
+
+            <span class="old-year">2026</span>
+
+            <span class="year-arrow">→</span>
+
+            <span class="new-year">2027</span>
+
+        </div>
+
+        <div class="year-divider year-reveal">
+            ✧
+        </div>
+
+        <blockquote class="friendship-quote"
+                    id="friendshipQuote">
+
+            A new year means new memories,
+            but some people are worth carrying
+            into every chapter of life.
+
+        </blockquote>
+
+        <p class="princess-message"
+           id="princessMessage">
+
+            And Princess, you're one of those people.
+
+        </p>
+
+        <button id="yearNext"
+                class="magic-button year-next">
+
+            Shall we make some more memories? →
+
+        </button>
+
+        <button id="yearBack"
+                class="quiet-button">
+
+            ← Previous chapter
+
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- TEMPORARY GAME ENTRANCE -->
+
+
+<!-- LUDO GAME ENTRANCE -->
+
+<section id="gameEntrance" class="page">
+
+    <div class="journey-container">
+
+        <div class="chapter-label">
+            ✧ AN UNFINISHED BATTLE ✧
+        </div>
+
+        <div class="game-dice">🎲</div>
+
+        <h1 class="journey-title">
+            Princess,<br>
+            <span>We Have Unfinished Business.</span>
+        </h1>
+
+        <p class="journey-intro">
+            Enough emotional stuff.
+            It's time to settle something important.
+        </p>
+
+        <p class="game-teaser">
+            One board. Two rivals. One winner.
+        </p>
+
+        <button id="startLudo" class="magic-button">
+            Challenge accepted →
+        </button>
+
+        <button id="gameBack" class="quiet-button">
+            ← Previous chapter
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- LUDO GAME -->
+
+<section id="ludoPage" class="page">
+
+    <div class="ludo-container">
+
+        <div class="chapter-label">
+            ✧ THE FINAL SHOWDOWN ✧
+        </div>
+
+        <h1 class="ludo-title">
+            Minion <span>vs</span> Samry
+        </h1>
+
+        <p class="ludo-subtitle">
+            May the most dramatic player win.
+        </p>
+
+        <div class="ludo-layout">
+
+            <div class="ludo-board-area">
+
+                <div class="ludo-scoreboard">
+
+                    <div id="princessScore"
+                         class="player-score princess-score">
+
+                        <span>👑 Princess</span>
+
+                        <strong id="princessHome">
+                            2 / 4 Home
+                        </strong>
+
+                    </div>
+
+                    <div id="samryScore"
+                         class="player-score samry-score">
+
+                        <span>😎 Samry</span>
+
+                        <strong id="samryHome">
+                            2 / 4 Home
+                        </strong>
+
+                    </div>
+
+                </div>
+
+                <div id="ludoBoard"
+                     aria-label="Ludo game board">
+                </div>
+
+            </div>
+
+            <div class="ludo-controls">
+
+                <div id="turnIndicator"
+                     class="turn-indicator">
+
+                    Princess's turn
+
+                </div>
+
+                <div id="diceFace"
+                     class="dice-face">
+
+                    ⚀
+
+                </div>
+
+                <button id="rollDice"
+                        class="magic-button">
+
+                    Roll the dice 🎲
+
+                </button>
+
+                <p id="ludoInstruction"
+                   aria-live="polite">
+
+                    Roll the dice to begin.
+
+                </p>
+
+                <div class="samry-chat">
+
+                    <div class="samry-avatar">😎</div>
+
+                    <div>
+
+                        <strong>Samry says...</strong>
+
+                        <p id="samryMessage">
+
+                            Don't celebrate too early,
+                            Princess!
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="ludo-rules">
+
+                    <strong>Quick rules</strong>
+
+                    <p>🎲 Roll and select a glowing token.</p>
+
+                    <p>⭐ Stars are safe squares.</p>
+
+                    <p>6️⃣ Roll a six for another turn.</p>
+
+                    <p>🏠 Reach home with an exact roll.</p>
+
+                </div>
+
+                <button id="restartLudo"
+                        class="quiet-button">
+
+                    Restart match
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- VICTORY PAGE -->
+
+<section id="ludoVictory" class="page">
+
+    <div id="victoryConfetti"></div>
+
+    <div class="victory-content">
+
+        <div class="victory-crown">👑</div>
+
+        <div class="chapter-label">
+            ✧ WE HAVE A WINNER ✧
+        </div>
+
+        <h1 class="journey-title">
+
+            The Ludo Queen<br>
+
+            <span>Strikes Again!</span>
+
+        </h1>
+
+        <p class="victory-description">
+
+            Congratulations, Princess!
+
+            You have officially defeated Samry.
+
+        </p>
+
+        <div class="victory-certificate">
+
+            <span>OFFICIAL CERTIFICATE</span>
+
+            <h2>Her Majesty, Princess</h2>
+
+            <p>Undisputed Ludo Champion</p>
+
+            <p>Professional Samry Defeater</p>
+
+            <div class="certificate-medal">🏆</div>
+
+            <small>
+                Issued by a very disappointed Samry.
+            </small>
+
+        </div>
+
+        <p class="victory-joke">
+
+            Fine. You won.
+
+            I'm definitely asking for a rematch.
+
+        </p>
+
+        <button id="victoryNext"
+                class="magic-button">
+
+            Your next surprise awaits →
+
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- TEMPORARY NEXT SURPRISE -->
+
+
+<!-- MAGICAL GIFT BOX -->
+
+<section id="nextSurprise" class="page">
+
+    <div class="surprise-container">
+
+        <div class="chapter-label">
+            ✧ SOMETHING MONEY CAN'T BUY ✧
+        </div>
+
+        <h1 class="journey-title">
+            A Little Box of<br>
+            <span>Happiness.</span>
+        </h1>
+
+        <p class="journey-intro">
+            Some gifts aren't meant to be wrapped.
+            But I wrapped these anyway.
+        </p>
+
+        <div id="giftStage">
+
+            <button id="openGift"
+                    aria-label="Open your gift">
+
+                <span class="gift-sparkle sparkle-one">✦</span>
+                <span class="gift-sparkle sparkle-two">✧</span>
+                <span class="gift-sparkle sparkle-three">✦</span>
+
+                <span class="gift-bow">
+                    <span></span>
+                    <span></span>
+                </span>
+
+                <span class="gift-lid"></span>
+
+                <span class="gift-body"></span>
+
+            </button>
+
+            <p class="gift-hint">
+                Go on, Princess. Unwrap it!
+            </p>
+
+        </div>
+
+        <div id="giftCollection" hidden>
+
+            <p class="gift-introduction">
+                Five little things I wish for you.
+            </p>
+
+            <div class="gift-grid">
+
+                <button class="little-gift">
+
+                    <span class="gift-icon">🌻</span>
+
+                    <strong>A Little Sunshine</strong>
+
+                    <span class="gift-message">
+                        May your ordinary days have
+                        extraordinary reasons to smile.
+                    </span>
+
+                    <small>Tap to discover</small>
+
+                </button>
+
+                <button class="little-gift">
+
+                    <span class="gift-icon">🦋</span>
+
+                    <strong>A Little Freedom</strong>
+
+                    <span class="gift-message">
+                        Never stop being the wonderfully
+                        unique person you are.
+                    </span>
+
+                    <small>Tap to discover</small>
+
+                </button>
+
+                <button class="little-gift">
+
+                    <span class="gift-icon">🍀</span>
+
+                    <strong>A Little Luck</strong>
+
+                    <span class="gift-message">
+                        May the opportunities you deserve
+                        find their way to you.
+                    </span>
+
+                    <small>Tap to discover</small>
+
+                </button>
+
+                <button class="little-gift">
+
+                    <span class="gift-icon">🫙</span>
+
+                    <strong>A Jar of Laughter</strong>
+
+                    <span class="gift-message">
+                        For all our ridiculous conversations,
+                        silly fights and unnecessary drama.
+                    </span>
+
+                    <small>Tap to discover</small>
+
+                </button>
+
+                <button class="little-gift">
+
+                    <span class="gift-icon">⭐</span>
+
+                    <strong>A Little Reminder</strong>
+
+                    <span class="gift-message">
+                        Never forget how much your
+                        friendship is appreciated.
+                    </span>
+
+                    <small>Tap to discover</small>
+
+                </button>
+
+            </div>
+
+            <p id="giftCount" aria-live="polite">
+                0 of 5 surprises discovered
+            </p>
+
+            <div id="letterUnlock" hidden>
+
+                <p class="letter-teaser">
+                    And now, something I wanted
+                    to tell you...
+                </p>
+
+                <button id="openLetter"
+                        class="magic-button">
+
+                    A letter for you 💌
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <button id="surpriseBack"
+                class="quiet-button">
+
+            ← Previous chapter
+
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- TEMPORARY LETTER ENTRANCE -->
+
+<!-- STAGE 5: THE LETTER -->
+<section id="letterPage" class="page">
+
+    <div class="letter-experience">
+
+        <div class="letter-top-label">
+            ✧ A FEW WORDS FROM MY HEART ✧
+        </div>
+
+        <h1 class="letter-heading">
+            To My Dearest Princess, 👑💛
+        </h1>
+
+        <div class="letter-golden-line"></div>
+
+        <div class="letter-controls">
+            <button id="pauseLetter">⏸ Pause</button>
+            <button id="skipLetter">Read full letter</button>
+        </div>
+
+        <div id="typedLetter"></div>
+
+        <div id="letterEnding" hidden>
+
+            <div class="letter-closing-line"></div>
+
+            <button id="revealPS" class="magic-button">
+                Wait... There's a P.S. 🤭
+            </button>
+
+            <p id="letterPS" hidden>
+                P.S. Some wishes are sent through messages.
+                Yours just happened to come with butterflies,
+                a dancing Bob and an entire Ludo championship. 🤭✨
+            </p>
+
+            <button id="letterNext"
+                    class="magic-button" hidden>
+                One last surprise ✨
+            </button>
+
+        </div>
+
+        <button id="letterBack" class="quiet-button">
+            ← Previous chapter
+        </button>
+
+    </div>
+
+</section>
+
+<!-- TEMPORARY GRAND FINALE -->
+<!-- STAGE 6: GRAND FINALE -->
+
+<section id="grandFinale" class="page">
+
+    <canvas id="finaleFireworks"></canvas>
+
+    <div class="finale-container">
+
+        <div class="finale-label">
+            ✧ A BEAUTIFUL NEW BEGINNING ✧
+        </div>
+
+        <div id="finaleYear">2026</div>
+
+        <div id="finaleCelebration" hidden>
+
+            <h1 class="finale-heading">
+                Happy New Year,
+                <span>My Princess! 👑</span>
+            </h1>
+
+            <p class="finale-subtitle">
+                365 new days. Countless beautiful possibilities.
+            </p>
+
+            <div class="finale-gold-line"></div>
+
+            <div class="finale-wishes">
+
+                <div class="finale-wish">
+                    <span>🌻</span>
+                    Happiness
+                </div>
+
+                <div class="finale-wish">
+                    <span>🕊️</span>
+                    Peace
+                </div>
+
+                <div class="finale-wish">
+                    <span>🌟</span>
+                    Success
+                </div>
+
+                <div class="finale-wish">
+                    <span>🌷</span>
+                    Good Health
+                </div>
+
+                <div class="finale-wish">
+                    <span>🦋</span>
+                    Courage
+                </div>
+
+                <div class="finale-wish">
+                    <span>🤭</span>
+                    Endless Laughter
+                </div>
+
+                <div class="finale-wish">
+                    <span>💛</span>
+                    Beautiful Memories
+                </div>
+
+            </div>
+
+            <div id="wishSection">
+
+                <h2>Close your eyes for a moment...</h2>
+
+                <p>
+                    Think of something beautiful
+                    you wish for in 2027.
+                </p>
+
+                <button id="wishStar"
+                        aria-label="Send your wish to the stars">
+                    🌟
+                </button>
+
+                <p id="wishHint">
+                    Tap the star when you're ready.
+                </p>
+
+            </div>
+
+            <div id="finalMessage" hidden>
+
+                <div class="finale-gold-line"></div>
+
+                <h2>
+                    A little wish for my Dearest Princess...
+                    👑🦋
+                </h2>
+
+                <p>
+                    May 2027 feel like warm sunshine,
+                    unexpected happiness and your favourite
+                    song playing at just the right moment. 🌻
+                </p>
+
+                <p>
+                    Take life at your own pace, celebrate
+                    your little victories and be gentle
+                    with yourself on difficult days.
+                </p>
+
+                <p class="finale-highlight">
+                    Even when you don't feel like sunshine,
+                    you're still just as deserving of its
+                    warmth. 💛
+                </p>
+
+                <p>
+                    Somewhere along the way, you became
+                    someone truly special to me.
+                    There's a little extra affection tucked
+                    into these words, but nothing about our
+                    friendship needs to change.
+                    I cherish what we share, exactly as it is. 🌷
+                </p>
+
+                <p>
+                    And if I could whisper something
+                    to 2027, it would be...
+                </p>
+
+                <p class="finale-highlight">
+                    Be gentle with her heart,
+                    generous with her happiness,
+                    and give her a thousand beautiful
+                    reasons to smile. ✨
+                </p>
+
+                <h2 class="finale-last-wish">
+                    Happy New Year,
+                    My Dearest Princess! 👑
+                </h2>
+
+                <p>
+                    May life bring a little extra magic
+                    into your world, just as your friendship
+                    has brought into mine. 🦋
+                </p>
+
+                <p>
+                    With the warmest wishes
+                    and a little extra affection,
+                </p>
+
+                <div class="finale-signature">
+                    — Smazy Pie 💌
+                </div>
+
+                <div class="finale-gold-line"></div>
+
+                <div class="finale-credit">
+                    MADE WITH THOUGHT, TIME
+                    &amp; A LITTLE MAGIC
+                </div>
+
+                <button id="celebrateAgain"
+                        class="magic-button">
+                    More fireworks! 🎆
+                </button>
+
+                <button id="reliveJourney"
+                        class="quiet-button">
+                    ↻ Relive our little journey
+                </button>
+
+            </div>
+
+        </div>
+
+        <button id="finaleBack" class="quiet-button">
+            ← Back to the letter
+        </button>
+
+    </div>
+
+</section>
+
+
+    <div id="transition"></div>
+
+    <script src="script.js"></script>
+    <script src="ludo.js"></script>
+    <script src="surprise.js"></script>
+    <script src="letter.js"></script>
+    <script src="finale.js"></script>
+
+</body>
+</html>

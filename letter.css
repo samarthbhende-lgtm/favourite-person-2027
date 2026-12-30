@@ -1,0 +1,207 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600;1,700&family=Dancing+Script:wght@500;600;700&display=swap');
+
+#letterPage {
+    position: relative;
+    overflow: hidden;
+    align-items: flex-start;
+    background:
+        radial-gradient(
+            ellipse at 20% 10%,
+            rgba(255, 235, 188, 0.45),
+            transparent 50%
+        ),
+        radial-gradient(
+            ellipse at 90% 70%,
+            rgba(244, 192, 185, 0.35),
+            transparent 55%
+        );
+}
+
+.letter-experience {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 45px 20px 70px;
+    text-align: center;
+}
+
+.letter-top-label {
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #a27b58;
+    margin-bottom: 30px;
+    animation: letterAppear 1.5s ease both;
+}
+
+.letter-heading {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-style: italic;
+    font-weight: 600;
+    font-size: clamp(38px, 6vw, 72px);
+    color: #a76c70;
+    line-height: 1.2;
+    text-shadow: 0 0 25px rgba(201, 141, 128, 0.25);
+    animation: letterAppear 2s ease both;
+}
+
+.letter-golden-line,
+.letter-closing-line {
+    width: 110px;
+    height: 2px;
+    margin: 30px auto;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #c89b62,
+        transparent
+    );
+}
+
+.letter-controls {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 40px;
+}
+
+.letter-controls button {
+    border: 1px solid rgba(167, 108, 112, 0.35);
+    background: rgba(255, 249, 238, 0.35);
+    color: #956d62;
+    border-radius: 30px;
+    padding: 9px 18px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.letter-controls button:hover {
+    background: rgba(255, 249, 238, 0.85);
+    transform: translateY(-2px);
+}
+
+#typedLetter {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-style: italic;
+    font-weight: 600;
+    font-size: clamp(24px, 3vw, 34px);
+    line-height: 1.65;
+    color: #65483d;
+    overflow-wrap: break-word;
+}
+
+#typedLetter p {
+    margin: 0 0 32px;
+    min-height: 1.65em;
+}
+
+#typedLetter .typing-cursor::after {
+    content: '|';
+    color: #b97978;
+    margin-left: 3px;
+    animation: letterBlink 0.8s infinite;
+}
+
+#typedLetter .letter-highlight {
+    color: #a76c70;
+    font-weight: 700;
+}
+
+#typedLetter .letter-new-year {
+    font-size: clamp(32px, 5vw, 50px);
+    color: #a76c70;
+    text-shadow: 0 0 22px rgba(200, 155, 98, 0.35);
+    margin: 45px 0;
+}
+
+#typedLetter .letter-final-signature {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(45px, 6vw, 65px);
+    font-weight: 700;
+    color: #a76c70;
+    margin-top: 25px;
+}
+
+#letterEnding:not([hidden]) {
+    animation: letterAppear 1.5s ease both;
+}
+
+#letterPS {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-style: italic;
+    font-weight: 600;
+    font-size: clamp(24px, 3vw, 32px);
+    line-height: 1.6;
+    color: #956d62;
+    margin: 35px auto;
+    max-width: 700px;
+}
+
+#letterPS:not([hidden]) {
+    animation: letterAppear 1.5s ease both;
+}
+
+#letterNext:not([hidden]) {
+    display: inline-block;
+    margin: 25px auto;
+    animation: letterAppear 1.5s ease both;
+}
+
+#letterBack {
+    display: block;
+    margin: 45px auto 0;
+}
+
+#letterPage [hidden] {
+    display: none !important;
+}
+
+@keyframes letterBlink {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0;
+    }
+}
+
+@keyframes letterAppear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+
+    .letter-experience {
+        padding: 25px 0 50px;
+    }
+
+    .letter-top-label {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    #typedLetter {
+        font-size: 25px;
+        line-height: 1.65;
+    }
+
+    #typedLetter p {
+        margin-bottom: 26px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #letterPage * {
+        animation: none !important;
+    }
+}
